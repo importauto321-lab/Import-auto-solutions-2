@@ -200,8 +200,16 @@
               <option>Express (need it fast)</option>
             </select>
           </label>
-          <label>Pickup city, state or ZIP *<input type="text" name="pickup" required></label>
-          <label>Delivery city, state or ZIP *<input type="text" name="delivery" required></label>
+          <label>Pickup state *
+            <select name="pickup_state" required><option>AL</option><option>AK</option><option>AZ</option><option>AR</option><option>CA</option><option>CO</option><option>CT</option><option>DE</option><option>DC</option><option>FL</option><option>GA</option><option>HI</option><option>ID</option><option>IL</option><option>IN</option><option>IA</option><option>KS</option><option>KY</option><option>LA</option><option>ME</option><option>MD</option><option>MA</option><option>MI</option><option>MN</option><option>MS</option><option>MO</option><option>MT</option><option>NE</option><option>NV</option><option>NH</option><option>NJ</option><option>NM</option><option>NY</option><option selected>NC</option><option>ND</option><option>OH</option><option>OK</option><option>OR</option><option>PA</option><option>RI</option><option>SC</option><option>SD</option><option>TN</option><option>TX</option><option>UT</option><option>VT</option><option>VA</option><option>WA</option><option>WV</option><option>WI</option><option>WY</option></select>
+          </label>
+          <label>Pickup city *<input type="text" name="pickup_city" required></label>
+          <label>Pickup ZIP (if you know it)<input type="text" name="pickup_zip" inputmode="numeric" autocomplete="off" maxlength="10"></label>
+          <label>Delivery state *
+            <select name="delivery_state" required><option value="">Choose</option><option>AL</option><option>AK</option><option>AZ</option><option>AR</option><option>CA</option><option>CO</option><option>CT</option><option>DE</option><option>DC</option><option>FL</option><option>GA</option><option>HI</option><option>ID</option><option>IL</option><option>IN</option><option>IA</option><option>KS</option><option>KY</option><option>LA</option><option>ME</option><option>MD</option><option>MA</option><option>MI</option><option>MN</option><option>MS</option><option>MO</option><option>MT</option><option>NE</option><option>NV</option><option>NH</option><option>NJ</option><option>NM</option><option>NY</option><option>NC</option><option>ND</option><option>OH</option><option>OK</option><option>OR</option><option>PA</option><option>RI</option><option>SC</option><option>SD</option><option>TN</option><option>TX</option><option>UT</option><option>VT</option><option>VA</option><option>WA</option><option>WV</option><option>WI</option><option>WY</option></select>
+          </label>
+          <label>Delivery city *<input type="text" name="delivery_city" required></label>
+          <label>Delivery ZIP (if you know it)<input type="text" name="delivery_zip" inputmode="numeric" autocomplete="off" maxlength="10"></label>
           <label>Vehicle (year, make, model) or freight description<input type="text" name="vehicle_or_freight"></label>
           <label>Does the vehicle run?
             <select name="runs">
