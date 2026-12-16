@@ -178,3 +178,8 @@ input:focus, select:focus, textarea:focus { border-color: var(--navy-2); outline
   .btn-call { padding: 10px 12px; font-size: 0.85rem; }
 }
 @media (min-width: 641px) and (max-width: 720px) { .nav { display: none; } }
+
+/* Pickup and delivery boxes on the quote form */
+.place { border: 1px solid var(--line); border-radius: var(--radius); margin: 0; padding: 14px; min-width: 0; display: grid; gap: 12px; grid-template-columns: 1fr 2fr 1.4fr; align-items: end; }
+.place legend { font-weight: 800; font-size: 1.1rem; padding: 0 6px; }
+@media (max-width: 640px) { .place { grid-template-columns: 1fr; } }
