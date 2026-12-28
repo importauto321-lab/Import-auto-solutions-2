@@ -183,3 +183,14 @@ input:focus, select:focus, textarea:focus { border-color: var(--navy-2); outline
 .place { border: 1px solid var(--line); border-radius: var(--radius); margin: 0; padding: 14px; min-width: 0; display: grid; gap: 12px; grid-template-columns: 1fr 2fr 1.4fr; align-items: end; }
 .place legend { font-weight: 800; font-size: 1.1rem; padding: 0 6px; }
 @media (max-width: 640px) { .place { grid-template-columns: 1fr; } }
+
+/* Dispatch class link and banner */
+.btn-class{background:transparent;border:2px solid #e8a93a;color:#e8a93a;margin-right:10px;padding:8px 16px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn-class:hover{background:#e8a93a;color:#14243a}
+.class-band{background:#0f2238;color:#fff;border-top:4px solid #e8a93a;text-align:center;padding:2.75rem 0}
+.class-inner{max-width:760px}
+.class-kicker{letter-spacing:.2em;text-transform:uppercase;font-weight:700;font-size:.8rem;color:#e8a93a;margin:0 0 .5rem}
+.class-band h2{color:#fff;font-size:clamp(1.6rem,4.5vw,2.2rem);margin:.4rem 0 .8rem}
+.class-band p{margin:.5rem auto;opacity:.92;font-size:1.1rem}
+.btn-class-solid{display:inline-block;margin-top:1rem;background:#e8a93a;color:#0f2238;font-weight:800;padding:.85rem 1.8rem;border-radius:10px;text-decoration:none}
+@media (max-width: 720px){.btn-class{display:none}}
